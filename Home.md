@@ -1,4 +1,6 @@
-=''featsel'' -- a framwork for benchmarking of feature selection algorithms and cost functions=
+# **featsel** -- a framwork for benchmarking of feature selection algorithms and cost functions=
+
+
 
 == Contents ==
 
