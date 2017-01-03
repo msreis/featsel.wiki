@@ -1,53 +1,6 @@
-//==============================================================================
-//
-//    featsel -- a flexible feature selection program.
-//    Copyright (C) 2016  Marcelo S. Reis
-//
-//    This program is free software: you can redistribute it and/or modify
-//    it under the terms of the GNU General Public License as published by
-//    the Free Software Foundation, either version 3 of the License, or
-//    (at your option) any later version.
-//
-//    This program is distributed in the hope that it will be useful,
-//    but WITHOUT ANY WARRANTY; without even the implied warranty of
-//    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-//    GNU General Public License for more details.
-//
-//    You should have received a copy of the GNU General Public License
-//    along with this program.  If not, see <http://www.gnu.org/licenses/>.
-//
-//==============================================================================
+=''featsel'' -- a framwork for benchmarking of feature selection algorithms and cost functions=
 
-SUMMARY:
-
-(1) CONTENTS
-
-(2) REQUIREMENTS
-
-(3) HOW TO COMPILE
-  (3.1) MAIN PROGRAM
-  (3.2) THE EXTENDED MARKUP LANGUAGE (XML) PARSER
-  (3.3) UPDATE 'featsel.cpp' AND 'featselTest.cpp' FILES
-  (3.4) HELP MAN PAGE
-  (3.5) EVERYTHING AT ONCE
-  (3.6) CLEAN OBJECTS AND BINARIES
-
-(4) USING FEATSEL
-  (4.1) MAIN PROGRAM
-  (4.2) UNIT TESTS
-  (4.3) RUNNING THE BENCHMARKING PROGRAM
-
-(5) INCLUDING AND REMOVING ALGORITHMS AND COST FUNCTIONS
-  (5.1) INCLUDING A NEW ALGORITHM
-  (5.2) INCLUDING A NEW COST FUNCTION
-  (5.3) REMOVING AN ALGORITHM
-  (5.4) REMOVING A COST FUNCTION
-
-(6) BUG REPORT AND CONTACT
-
---------------------------------------------------------------------------------
-
-(1) CONTENTS
+== Contents ==
 
 This zip package should contain the following directories and files:
 
@@ -124,7 +77,7 @@ This zip package should contain the following directories and files:
 --------------------------------------------------------------------------------
 --------------------------------------------------------------------------------
 
-(2) REQUIREMENTS
+== Requirements ==
 
 
 These requirements are mandatory:
@@ -152,14 +105,9 @@ Additionally, the following dependencies are recommended:
 * GNU groff to update a help man page.
 
 
---------------------------------------------------------------------------------
---------------------------------------------------------------------------------
+== How to compile ==
 
-(3) HOW TO COMPILE
-
---------------------------------------------------------------------------------
-
-(3.1) THE MAIN PROGRAM AND THE UNIT TESTS
+=== The main program and unit tests ===
 
 After unzip this package, just open a terminal and type, inside the directory
 were it was unzipped:
@@ -170,9 +118,7 @@ To compile the tests, type:
 
 $> make test
 
---------------------------------------------------------------------------------
-
-(3.2) THE EXTENDED MARKUP LANGUAGE (XML) PARSER
+=== The extended markup language (XML) parser ===
 
 Warning: this procedure requires GNU Bison and GNU Flex.
 
@@ -184,9 +130,8 @@ And then:
 
 $> make flex
 
---------------------------------------------------------------------------------
 
-(3.3) UPDATE 'featsel.cpp' AND 'featselTest.cpp' FILES
+=== Updating 'featsel.cpp' and 'featselTest.cpp' ===
 
 Warning: this procedure requires Perl 5.
 
@@ -203,9 +148,7 @@ to update the featsel program main and unit test main files, respectively.
 After a successful addition of new algorithms and/or cost functions, these two
 commands are executed automatically.
 
---------------------------------------------------------------------------------
-
-(3.4) HELP MAN PAGE
+=== Help man page ===
 
 Warning: this procedure requires GNU groff.
 
@@ -215,9 +158,7 @@ $> make help
 
 to update the help man page (file "docs/featsel.txt").
 
---------------------------------------------------------------------------------
-
-(3.5) EVERYTHING AT ONCE
+=== Everything at once ===
 
 Warning: this procedure requires Perl 5, GNU Bison, Flex and groff.
 
@@ -227,23 +168,16 @@ $> make all
 
 in order to compile at once everything listed in items (3.1)--(3.4).
 
---------------------------------------------------------------------------------
-
-(3.6) CLEAN OBJECTS AND BINARIES
+=== Clean objects and binaries ===
 
 To remove the objects and binaries produced by the compiler, type:
 
 $> make clean
 
 
---------------------------------------------------------------------------------
---------------------------------------------------------------------------------
+== Using featsel ==
 
-(4) USING FEATSEL
-
---------------------------------------------------------------------------------
-
-(4.1) MAIN PROGRAM
+=== Main program ===
 
 To run the featsel program, after a successful compilation just type 
 
@@ -258,7 +192,7 @@ $> bin/featsel -f input/subset_sum/Test_07_A.xml -c subset_sum -a sfs -m 4
 The output of this call should be like this one:
 
 
-== List of best subsets found ==
+\=\= List of best subsets found \=\=
  X : c(X)
  <0101111> : 0
  <0001111> : 2
@@ -271,7 +205,7 @@ Required time to compute the visited subsets: 1770 microseconds
 
 Elapsed time of execution of the algorithm (in microseconds): 2074
 
-== End of processing ==
+\=\= End of processing \=\=
 
  
 The first column is a subset X of the set S of elements, in the format 
@@ -281,9 +215,7 @@ otherwise, and the second column is the cost of X, that is, the value of c(X).
 For the proper use of the parameters, type "bin/featsel -h" or look at featsel
 paper describing this framework.
 
---------------------------------------------------------------------------------
-
-(4.2) UNIT TESTS
+=== Unit tests ===
 
 To run the test program, make test and type:
 
@@ -292,9 +224,7 @@ $> bin/featselTest
 It should run all the tests automatically, displaying the results into the
 standard output.
 
---------------------------------------------------------------------------------
-
-(4.3) RUNNING THE BENCHMARKING PROGRAM
+=== Running the benchmarking program ===
 
 The syntax of benchmarking auxiliary program is:
 
@@ -322,8 +252,8 @@ Where:
 In the following, we show two examples with different usage of the syntax.
 
 
-(4.3.1) EXAMPLE 1: running optimal search with subset sum instances created
-on-the-fly by the benchmarking program.
+==== Example 1: running optimal search with subset sum instances created
+on-the-fly by the benchmarking program ====
 
 Try to type:
 
@@ -377,14 +307,10 @@ $> perl bin/run_benchmarking.pl test 1 explicit 20 5 1 100
 In this example, for each instance (regardless of its size), each algorithm will
 compute the cost function up to 100 times and then end its execution.
 
---------------------------------------------------------------------------------
---------------------------------------------------------------------------------
-  
-(5) CREATING NEW ALGORITHMS AND COST FUNCTIONS
 
---------------------------------------------------------------------------------
+== Creating new algorithms and cost functions ==
 
-  (5.1) INCLUDING A NEW ALGORITHM
+=== Including a new algorithm ===
 
 To include a new algorithm, type:
 
@@ -418,9 +344,8 @@ Besides, the "Makefile", "featsel.cpp", and "featselTest.cpp" will be properly
 updated. The user must just edit the files in the directory tree above and 
 run "make" and "make test" in order to have her/his new algorithm available.
 
---------------------------------------------------------------------------------
 
-  (5.2) INCLUDING A NEW COST FUNCTION
+=== Including a new cost function ===
 
 To include a new cost function, type:
 
@@ -467,14 +392,7 @@ instances of the newly included cost function, then the user must edit a
 subroutine to this end within the file "/lib/Y.m"; the subroutine itself will be
 named as "sub random_y_instance", where "y" is the code of the cost function Y.
 
---------------------------------------------------------------------------------
---------------------------------------------------------------------------------
-
-(6) BUG REPORT AND CONTACT:
+== Bug and report contact ==
 
 Marcelo S. Reis
 msreis at butantan dot gov dot br
-
-
---------------------------------------------------------------------------------
-END OF README.TXT
