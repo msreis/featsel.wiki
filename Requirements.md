@@ -1,6 +1,6 @@
 In order to run featsel, there are mandatory and recommended software requirements. These latter ones are not required to run the framework, but they allow the user to make use of extra features.
 
-== Mandatory dependencies
+## Mandatory dependencies
 
 - a terminal environment (XTerm, MS-DOS prompt, etc.);
 
@@ -9,7 +9,7 @@ In order to run featsel, there are mandatory and recommended software requiremen
 - a C++ compiler (GNU g++ or equivalent), with the standard libraries.
 
 
-== Recommended dependencies
+## Recommended dependencies
 
 - GNU Bison 2.4.1 or higher, required to update the XML parser.
 
@@ -25,3 +25,6 @@ In order to run featsel, there are mandatory and recommended software requiremen
 - GNU groff to update a help man page.
 
 - Weka workbench version 3.6.13 (to run the benchmarking script).
+
+***
+[[Back to home|Home]]
