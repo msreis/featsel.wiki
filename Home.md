@@ -10,7 +10,7 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 3. [[Running tests]]
 
-4. [[Using featsel]]
+4. [[Using featsel main program]]
 
 5. [[Adding and removing algorithms and cost functions]]
 
