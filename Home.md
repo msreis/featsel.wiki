@@ -8,10 +8,12 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 2. [[Installation]]
 
-3. [[Using featsel]]
+3. [[Running tests]]
 
-4. [[Running tests]]
+4. [[Using featsel]]
 
-5. [[Running the benchmarking program]]
+5. [[Adding and removing algorithms and cost functions]]
 
-6. [[Bug report and contact]]
+6. [[Running the benchmarking program]]
+
+7. [[Bug report and contact]]
