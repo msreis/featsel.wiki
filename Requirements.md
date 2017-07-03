@@ -1,5 +1,7 @@
 In order to run featsel, there are mandatory and recommended software requirements. These latter ones are not required to run the framework, but they allow the user to make use of extra features.
 
+***
+
 ## Mandatory dependencies
 
 - a terminal environment (XTerm, MS-DOS prompt, etc.);
@@ -8,6 +10,7 @@ In order to run featsel, there are mandatory and recommended software requiremen
 
 - a C++ compiler (GNU g++ or equivalent), with the standard libraries.
 
+***
 
 ## Recommended dependencies
 
