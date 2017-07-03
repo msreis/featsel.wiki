@@ -12,6 +12,4 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 5. [[Running the benchmarking program]]
 
-## Bug Report and Contact:
-Marcelo S. Reis
-msreis at butantan dot gov dot br
+6. [[Bug report and contact]]
