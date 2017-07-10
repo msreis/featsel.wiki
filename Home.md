@@ -10,33 +10,33 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 1. [[Requirements]]
 
-- [[Mandatory dependencies|Requirements#mandatory-dependencies]]
+...- [[Mandatory dependencies|Requirements#mandatory-dependencies]]
 
-- [[Recommended dependencies|Requirements#recommended-dependencies]]
+...- [[Recommended dependencies|Requirements#recommended-dependencies]]
 
 ***
 
 2. [[Installation]]
 
-- [[Compiling the main program and the unit tests|Installation#compiling-the-main-program-and-the-unit-tests]]
+...- [[Compiling the main program and the unit tests|Installation#compiling-the-main-program-and-the-unit-tests]]
 
-- [[The Extended Markup Language (XML) parser|Installation#the-extended-markup-language-xml-parser]]
+...- [[The Extended Markup Language (XML) parser|Installation#the-extended-markup-language-xml-parser]]
 
-- [[Updating 'featsel.cpp' and 'featselTest.cpp' files|Installation#updating-featselcpp-and-featseltestcpp-files]]
+...- [[Updating 'featsel.cpp' and 'featselTest.cpp' files|Installation#updating-featselcpp-and-featseltestcpp-files]]
 
-- [[Compiling the help man page|Installation#compiling-the-help-man-page]]
+...- [[Compiling the help man page|Installation#compiling-the-help-man-page]]
 
-- [[Compiling everything at once|Installation#compiling-everything-at-once]]
+...- [[Compiling everything at once|Installation#compiling-everything-at-once]]
 
-- [[Cleaning objects and binaries|Installation#cleaning-objects-and-binaries]]
+...- [[Cleaning objects and binaries|Installation#cleaning-objects-and-binaries]]
 
 ***
 
 3. [[Running tests]]
 
-- [[Unit tests|Running-tests#unit-tests]]
+...- [[Unit tests|Running-tests#unit-tests]]
 
-- [[Performance tests|Running-tests#performance-tests]]
+...- [[Performance tests|Running-tests#performance-tests]]
 
 ***
 
@@ -45,6 +45,11 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 ***
 
 5. [[Adding and removing algorithms and cost functions]]
+
+...- [[Adding a new algorithm|Adding-and-removing-algorithms-and-cost-functions#adding-a-new-algorithm]]
+...- [[Adding a new cost function|Adding-and-removing-algorithms-and-cost-functions#adding-a-new-cost-function]]
+...- [[Removing an algorithm|Adding-and-removing-algorithms-and-cost-functions#removing-an-algorithm]]
+...- [[Removing a cost function|Adding-and-removing-algorithms-and-cost-functions#removing-a-cost-function]]
 
 ***
 
