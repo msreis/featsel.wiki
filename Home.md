@@ -40,21 +40,39 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 ***
 
-4. [[Using featsel main program]]
-
-***
-
-5. [[Adding and removing algorithms and cost functions]]
+4. [[Adding and removing algorithms and cost functions]]
 
    * [[Adding a new algorithm|Adding-and-removing-algorithms-and-cost-functions#adding-a-new-algorithm]]
+
    * [[Adding a new cost function|Adding-and-removing-algorithms-and-cost-functions#adding-a-new-cost-function]]
+
    * [[Removing an algorithm|Adding-and-removing-algorithms-and-cost-functions#removing-an-algorithm]]
+
    * [[Removing a cost function|Adding-and-removing-algorithms-and-cost-functions#removing-a-cost-function]]
 
 ***
+5. [[List of available algorithms and cost functions]]
 
-6. [[Running the benchmarking program]]
+   * [[List of algorithms]]
+
+   * [[List of cost functions]]
 
 ***
 
-7. [[Bug report and contact]]
+6. [[Using featsel main program]]
+
+***
+
+7. [[Running the benchmarking program]]
+
+   * [[Syntax|Running-the-benchmarking-program#syntax]]
+
+   * [[Example 1|https://github.com/msreis/featsel/wiki/Running-the-benchmarking-program#example-1]]
+
+   * [[Example 2|https://github.com/msreis/featsel/wiki/Running-the-benchmarking-program#example-2]]
+
+   * [[Example 3|https://github.com/msreis/featsel/wiki/Running-the-benchmarking-program#example-3]]
+
+***
+
+8. [[Bug report and contact]]
