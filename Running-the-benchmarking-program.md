@@ -1,3 +1,5 @@
+## Syntax
+
 The syntax of benchmarking auxiliary program is:
 
 ```
@@ -17,7 +19,8 @@ In the following sections, we show two examples with different usage of the synt
 
 ***
 
-#### Example 1: 
+## Example 1: 
+
 Running optimal search with subset sum instances createdon-the-fly by the benchmarking program.
 
 Try to type:
@@ -47,7 +50,8 @@ It also generates, for each algorithm, an eps graph which depicts the average re
 
 ***
 
-#### Example 2: 
+## Example 2: 
+
 Running an optimal search with Mean Conditional Entropy instances read directly from the /input/tmp directory.
 
 Try to type:
@@ -60,7 +64,8 @@ In this example, we assume that there are, for each instance size between 1 and 
 
 ***
 
-#### Example 3: 
+## Example 3: 
+
 Running a suboptimal search with Explicit instances created on-the-fly by the benchmarking program, with a limit of 100 calls of the cost function; these instances range from size 1 to 5, with 20 instances per size.
 
 Try to type:
