@@ -53,9 +53,9 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 ***
 5. [[List of available algorithms and cost functions]]
 
-   * [[List of algorithms]]
+   * [[List of algorithms|List-of-available-algorithms-and-cost-functions#list-of-algorithms]]
 
-   * [[List of cost functions]]
+   * [[List of cost functions|List-of-available-algorithms-and-cost-functions#list-of-cost-functions]]
 
 ***
 
