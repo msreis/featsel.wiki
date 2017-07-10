@@ -4,9 +4,15 @@
 
 This is the user's guide of featsel, a framework for benchmarking of feature selection algorithms and cost functions. In this wiki, the user has information regarding this software requirements, installation and testing, as well as how to use its functionalities. 
 
+***
+
 ### Index
 
 1. [[Requirements]]
+
+- [[Mandatory dependencies|Requirements#mandatory-dependencies]]
+
+- [[Recommended dependencies|Requirements#recommended-dependencies]]
 
 ***
 
