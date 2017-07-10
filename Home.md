@@ -34,6 +34,10 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 3. [[Running tests]]
 
+- [[Unit tests|Running-tests#unit-tests]]
+
+- [[Performance tests|Running-tests#performance-tests]]
+
 ***
 
 4. [[Using featsel main program]]
