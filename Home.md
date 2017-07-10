@@ -2,7 +2,9 @@
 
 ## featsel's user guide
 
-This is the user's guide of featsel, a framework for benchmarking of feature selection algorithms and cost functions. This wiki is organized into the following pages:
+This is the user's guide of featsel, a framework for benchmarking of feature selection algorithms and cost functions. In this wiki, the user has information regarding this software requirements, installation and testing, as well as how to use its functionalities. 
+
+### Index
 
 1. [[Requirements]]
 
