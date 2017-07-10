@@ -21,7 +21,7 @@ In the following sections, we show two examples with different usage of the synt
 
 ## Example 1: 
 
-Running optimal search with subset sum instances createdon-the-fly by the benchmarking program.
+Running optimal search with subset sum instances created on-the-fly by the benchmarking program.
 
 Try to type:
 
