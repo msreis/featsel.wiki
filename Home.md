@@ -6,14 +6,38 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 1. [[Requirements]]
 
+***
+
 2. [[Installation]]
+
+- [[Compiling the main program and the unit tests|Installation#compiling-the-main-program-and-the-unit-tests]]
+
+- [[The Extended Markup Language (XML) parser|Installation#the-extended-markup-language-xml-parser]]
+
+- [[Updating 'featsel.cpp' and 'featselTest.cpp' files|Installation#updating-featselcpp-and-featseltestcpp-files]]
+
+- [[Compiling the help man page|Installation#compiling-the-help-man-page]]
+
+- [[Compiling everything at once|Installation#compiling-everything-at-once]]
+
+- [[Cleaning objects and binaries|Installation#cleaning-objects-and-binaries]]
+
+***
 
 3. [[Running tests]]
 
+***
+
 4. [[Using featsel main program]]
+
+***
 
 5. [[Adding and removing algorithms and cost functions]]
 
+***
+
 6. [[Running the benchmarking program]]
+
+***
 
 7. [[Bug report and contact]]
