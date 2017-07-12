@@ -23,11 +23,11 @@ In order to run featsel, there are mandatory and recommended software requiremen
   - add and remove algorithms and cost functions;
    - run the benchmarking program.
 
-- [Gnuplot](http://www.gnuplot.info/) to generate performance graphs using the benchmarking program.
+- [Gnuplot](http://www.gnuplot.info/) to generate graphs using the benchmarking program.
 
 - [GNU groff](https://www.gnu.org/software/groff/) to update a help man page.
 
-- [Weka workbench](http://www.cs.waikato.ac.nz/ml/weka/) version 3.6.1 or higher (to run the [[performance test|Running-tests#performance-tests]]).
+- [Weka workbench](http://www.cs.waikato.ac.nz/ml/weka/) version 3.6.1 or higher (to run the [[performance tests|Running-tests#performance-tests]]).
 
 ***
 [[Back to home|Home]]
