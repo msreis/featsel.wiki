@@ -7,7 +7,7 @@ To run the test program, make test and type:
 ```
 
 It should run all the tests automatically, displaying the results into the
-standard output.
+standard output. If everything is ok, then the command above should run successfully all tests (in the [release 1.2](https://github.com/msreis/featsel/releases/tag/v1.2), 121 unit tests).
 
 ## Performance tests
 
