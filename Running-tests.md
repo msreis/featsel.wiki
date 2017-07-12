@@ -25,4 +25,5 @@ Then, you should be able to run the benchmarking by typing:
 > bin/compare_featsel_against_Weka.pl
 ```
 
-This script runs featsel and Weka, alternately, against several data sets obtained from the [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/index.php).
+This script runs featsel and Weka, alternately, against several data sets obtained from the [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/index.php). The obtained data sets were discretized (if needed), converted into featsel's ```.DAT``` format and stored into [```/input```](https://github.com/msreis/featsel/tree/master/input) directory; such data sets are identified by names beginning with upper-case letter.
+
