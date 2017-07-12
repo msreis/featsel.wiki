@@ -18,6 +18,5 @@ Then, you should be able to run the benchmarking by typing:
 ```
 > bin/compare_featsel_against_Weka.pl
 ```
-This script requires 
 
 This script runs featsel and Weka, alternately, against several data sets obtained from the [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/index.php).
