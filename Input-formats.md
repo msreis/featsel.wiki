@@ -18,7 +18,7 @@ Typically, the user has, for a given set S of features, a finite number of sampl
 |  6   |   1  | 1   |    F |
 |  7   |   1  | 0   |    T |
 
-In the above table, A (B) equal to one (zero) means that A (B) is present (absent) in a given sample. The information presented in the table above can be rearranged into a histogram depicting, for each subset of features, the number of occurrences that it was associated to each of the two labels:
+The information presented in the table above can be rearranged into a histogram depicting, for each realization of the feature set, the number of occurrences that it was associated to each of the two labels:
 
 |A | B  | |   F | T |
 |:-----------:|:----:|:----:|:--------:|:------------:|
