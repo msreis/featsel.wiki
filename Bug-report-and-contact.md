@@ -2,7 +2,7 @@ If you have any bug report and/or want to contact for other subjects (e.g., to c
 
 Please, address your message to:
 
-msreis at butantan dot gov dot br.
+marcelo.reis at butantan dot gov dot br.
 
 ***
 
