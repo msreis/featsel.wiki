@@ -12,7 +12,7 @@ Typically, the user has, for a given set S of features, a finite number of sampl
 
 | Sample number |  A      |    B   |   Class label  |
 |:-----------:|:--------:|:--------:|:------------:|
-|     1     |   0      |    1      |    F    |
+|     1     |   0      |    0      |    F    |
 |  2   |   1  | 1  |     T |
 |  3   |   1  | 1    |   T |
 |  4   |   0  | 1  |     F |
@@ -24,16 +24,16 @@ The information presented in the table above can be rearranged into a histogram 
 
 |A | B  | |   F | T |
 |:-----------:|:----:|:----:|:--------:|:------------:|
-| 0 | 1 ||       1 |  0 |
+| 0 | 0 ||       1 |  0 |
 | 1 | 0   ||    0  | 2 |
 | 1 | 1     ||   1 |  2 |
 
-In the table above, the realization `0 0` is not present, since it was not observed in any sample.
+In the table above, the realization `0 1` is not present, since it was not observed in any sample.
 
 The featsel DAT format is precisely the table above without the table head: 
 
 ```
-0 1  1 0
+0 0  1 0
 1 0  0 2
 1 1  1 2
 ```
