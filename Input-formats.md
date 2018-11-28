@@ -1,5 +1,7 @@
 Presently, featsel is compatible with two types of input files: the DAT and the XML formats.
 
+***
+
 ### The DAT format
 
 This input file format is useful for supervised learning.
@@ -31,7 +33,7 @@ The featsel DAT format is precisely the table above without the table head:
 1 0  0 2
 1 1  1 2
 ```
-It is noteworthy to mention that both the feature values and the number of labels do not need to be binary, just non-negative integer; for example, if we have two features, one defined in {0,1} and another one in {0,...,4}, and five labels, one possible DAT file would be:
+It is noteworthy to mention that both the feature values and the number of labels do not need to be binary, just non-negative integers. For example, if we have two features, one defined in {0,1} and another one in {0,...,4}, and five labels, one possible DAT file would be:
 
 ```
 0 4  1 1 0 0 0
@@ -39,5 +41,39 @@ It is noteworthy to mention that both the feature values and the number of label
 1 2  0 0 0 0 3
 0 1  2 2 0 7 10
 ```
- 
+
+***
+
+### The XML format
+
+This input file is suitable for situations in which the user wants to evaluate a feature selection algorithm from the optimization point of view. In this type of situation, we generally have a close-form expression as a cost function, which receives as argument values of features. Therefore, the XML data structure allows an easy description and documentation of the features (elements) of the set and their associated values.
+
+For example, assume that we have a cost function with two features as argument, each one consisting in a 3-dimensional array. A possible XML to describe an input for that cost function would be:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<ElementSet>
+  <SetName> An_alphanumeric_string </SetName>
+  <NumberOfElements> 2 </NumberOfElements>
+  <MaxNumberOfElementValues> 3 </MaxNumberOfElementValues>
+  <Element>
+    <name>A</name>
+    <value>1</value>
+    <value>2</value>
+    <value>1</value>
+  </Element>
+  <Element>
+    <name>B</name>
+    <value>0</value>
+    <value>2</value>
+    <value>3</value>
+  </Element>
+</ElementSet>
+```
+where `<SetName>` defines the name of the set of features (must be an alphanumeric string), `<NumberOfElements>` declares the number of features, and `<MaxNumberOfElementValues>` is the maximum dimensionality of each feature.
+
+There are cost functions with special XML tags; for example, the explicit-declared cost function has the tag `<cost>`. An example of this case is given in the [[supplementary material of the featsel paper|https://ars.els-cdn.com/content/image/1-s2.0-S2352711017300286-mmc1.pdf]].
+
+***
+
+
 
