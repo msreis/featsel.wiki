@@ -42,7 +42,7 @@ It is noteworthy to mention that both the feature values and the number of label
 
 ```
 0 1 0 4  1 1 0 0 0
-1 0 0 2  0 2 11 2
+1 0 0 2  0 2 11 1 2
 1 0 1 4  0 0 0 0 3
 0 0 1 1  2 2 0 7 10
 ```
