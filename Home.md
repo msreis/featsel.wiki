@@ -75,4 +75,8 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 ***
 
-8. [[Bug report and contact]]
+8. [[Input formats]]
+
+***
+
+9. [[Bug report and contact]]
