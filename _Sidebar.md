@@ -12,4 +12,6 @@
 
 7. [[Running the benchmarking program]]
 
-8. [[Bug report and contact]]
+8. [[Input formats]]
+
+9. [[Bug report and contact]]
