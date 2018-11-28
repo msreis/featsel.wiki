@@ -15,7 +15,7 @@ Typically, the user has, for a given set S of features, a finite number of sampl
 |     1     |   0      |    0      |    F    |
 |  2   |   1  | 1  |     T |
 |  3   |   1  | 1    |   T |
-|  4   |   0  | 1  |     F |
+|  4   |   0  | 0  |     F |
 |  5   |   1  | 0   |    T |
 |  6   |   1  | 1   |    F |
 |  7   |   1  | 0   |    T |
@@ -24,7 +24,7 @@ The information presented in the table above can be rearranged into a histogram 
 
 |A | B  | |   F | T |
 |:-----------:|:----:|:----:|:--------:|:------------:|
-| 0 | 0 ||       1 |  0 |
+| 0 | 0 ||       2 |  0 |
 | 1 | 0   ||    0  | 2 |
 | 1 | 1     ||   1 |  2 |
 
