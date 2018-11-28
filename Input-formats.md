@@ -1,4 +1,4 @@
-Presently, featsel is compatible with two types of input files: the DAT and the XML formats. In the [[input folder of the framework|https://github.com/msreis/featsel/tree/master/input]], there are many examples of input files using either one of these two formats.
+Presently, featsel is compatible with two types of input files: the DAT and the XML formats. In the [[source code input folder|https://github.com/msreis/featsel/tree/master/input]], there are many examples of input files using either of these two formats.
 
 In the following, we will present the specifications of each of these two input file formats.
 
