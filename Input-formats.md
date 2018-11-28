@@ -27,6 +27,7 @@ The information presented in the table above can be rearranged into a histogram 
 | 0 | 1 ||       1 |  0 |
 | 1 | 0   ||    0  | 2 |
 | 1 | 1     ||   1 |  2 |
+
 In the table above, the realization `0 0` is not present, since it was not observed in any sample.
 
 The featsel DAT format is precisely the table above without the table head: 
