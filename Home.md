@@ -77,9 +77,9 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 8. [[Input formats]]
 
-  * [[The DAT format|https://github.com/msreis/featsel/wiki/Input-formats#the-dat-format]]
+   * [[The DAT format|https://github.com/msreis/featsel/wiki/Input-formats#the-dat-format]]
 
-  * [[The XML format|https://github.com/msreis/featsel/wiki/Input-formats#the-xml-format]]
+   * [[The XML format|https://github.com/msreis/featsel/wiki/Input-formats#the-xml-format]]
 
 ***
 
