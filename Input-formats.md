@@ -35,13 +35,13 @@ The featsel DAT format is precisely the table above without the table head:
 1 0  0 2
 1 1  1 2
 ```
-It is noteworthy to mention that both the feature values and the number of labels do not need to be binary, just non-negative integers. For example, if we have two features, one defined in {0,1} and another one in {0,...,4}, and five labels, one possible DAT file would be:
+It is noteworthy to mention that both the feature values and the number of labels do not need to be binary, just non-negative integers. For example, if we have four features, three defined in {0,1} and another one in {0,...,4}, and five labels, one possible DAT file would be:
 
 ```
-0 4  1 1 0 0 0
-1 3  1 0 2 11 2
-1 2  0 0 0 0 3
-0 1  2 2 0 7 10
+0 1 0 4  1 1 0 0 0
+1 0 0 2  0 2 11 2
+1 0 1 4  0 0 0 0 3
+0 0 1 1  2 2 0 7 10
 ```
 
 ***
