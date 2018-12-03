@@ -8,15 +8,19 @@ The lists below present each algorithm or cost function accompanied by its respe
 | Algorithm | Argument code  | Class name | Original publication | 
 |-----------|:----------------:|:------------:|:----------------------:|
 | [[Best-First Search]] |      bfs | BFS  | [[http://www.sciencedirect.com/science/article/pii/S000437029700043X]] |
+| [[CHC Genetic Algorithm]] | chcga | CHCGA | [[https://www.sciencedirect.com/science/article/pii/B9780080506845500203]] |
 | [[Exhaustive Search]] |       es | ExhaustiveSearch  |  [[http://www.teses.usp.br/teses/disponiveis/45/45134/tde-05022013-123757/en.php]] |
-| [[Random Chain]]  |     rc | RandomChain | None |
+| [[K-Random U-chain]]  |   kruc | KRandomUChain | None |
+|  Parallelized SpecCMI with Nyström approximation | nystrom_spec_cmi | NystromSpecCMI | [[https://dl.acm.org/citation.cfm?id=2623611]] |
+| [[Random chain]]  |     rc | RandomChain | None |
 | [[Sequential Backward Floating Search]]  |   sbfs | SBFS |  [[http://www.sciencedirect.com/science/article/pii/0167865594901279]] |
 | [[Sequential Backward Search]]  |    sbs | SBS | [[http://ieeexplore.ieee.org/abstract/document/1057810/]] |
 | [[Sequential Forward Search]] |     sfs | SFS | [[http://ieeexplore.ieee.org/abstract/document/1672003/?reload=true]] |
 | [[Sequential Forward Floating Search]]  |   sffs | SFFS |  [[http://www.sciencedirect.com/science/article/pii/0167865594901279]] | 
 | [[Spectral Relaxation on Conditional Mutual Information]] | spec_cmi | SpecCMI | [[http://dl.acm.org/citation.cfm?id=2623611]] |
 | [[U-curve Branch and Bound]] |   ubb | UcurveBranchandBound |  [[http://www.teses.usp.br/teses/disponiveis/45/45134/tde-05022013-123757/en.php]] |
-| [[U-Curve Search]]  |    ucs | UCurveSearch |  [[https://arxiv.org/abs/1407.6067]] |
+| [[U-Curve Search]]  |    ucs | UCurveSearch |  [[https://www.sciencedirect.com/science/article/pii/S0020025518306789]] |
+| [[U-Curve Search ROBDD]]  |    ucs | UCurveSearch |  [[https://www.sciencedirect.com/science/article/pii/S0020025518306789]] |
 
 
 ***
