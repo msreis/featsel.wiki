@@ -20,7 +20,7 @@ The lists below present each algorithm or cost function accompanied by its respe
 | [[Spectral Relaxation on Conditional Mutual Information]] | spec_cmi | SpecCMI | [[http://dl.acm.org/citation.cfm?id=2623611]] |
 | [[U-curve Branch and Bound]] |   ubb | UcurveBranchandBound |  [[http://www.teses.usp.br/teses/disponiveis/45/45134/tde-05022013-123757/en.php]] |
 | [[U-Curve Search]]  |    ucs | UCurveSearch |  [[https://www.sciencedirect.com/science/article/pii/S0020025518306789]] |
-| [[U-Curve Search ROBDD]]  |    ucs | UCurveSearch |  [[https://www.sciencedirect.com/science/article/pii/S0020025518306789]] |
+| [[U-Curve Search ROBDD]]  |    ucsr | UCSR |  [[https://www.sciencedirect.com/science/article/pii/S0020025518306789]] |
 
 
 ***
