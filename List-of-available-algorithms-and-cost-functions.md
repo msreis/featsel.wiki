@@ -13,7 +13,7 @@ The lists below present each algorithm or cost function accompanied by its respe
 | [[K-Random U-chain]]  |   kruc | KRandomUChain | None |
 |  Parallelized SpecCMI with Nyström approximation | nystrom_spec_cmi | NystromSpecCMI | [[https://dl.acm.org/citation.cfm?id=2623611]] |
 | [[Random chain]]  |     rc | RandomChain | [[https://www.sciencedirect.com/science/article/pii/S2352711017300286]] |
-| [[Ris--Barrera--Martins--Jr. | rbm | RBM | [[https://www.sciencedirect.com/science/article/pii/S0031320309003318]] |
+| [[Ris--Barrera--Martins--Jr]] | rbm | RBM | [[https://www.sciencedirect.com/science/article/pii/S0031320309003318]] |
 | [[Sequential Backward Floating Search]]  |   sbfs | SBFS |  [[http://www.sciencedirect.com/science/article/pii/0167865594901279]] |
 | [[Sequential Backward Search]]  |    sbs | SBS | [[http://ieeexplore.ieee.org/abstract/document/1057810/]] |
 | [[Sequential Forward Search]] |     sfs | SFS | [[http://ieeexplore.ieee.org/abstract/document/1672003/?reload=true]] |
