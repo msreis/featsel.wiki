@@ -9,10 +9,10 @@ The lists below present each algorithm or cost function accompanied by its respe
 |-----------|:----------------:|:------------:|:----------------------:|
 | [[Best-First Search]] |      bfs | BFS  | [[http://www.sciencedirect.com/science/article/pii/S000437029700043X]] |
 | [[CHC Genetic Algorithm]] | chcga | CHCGA | [[https://www.sciencedirect.com/science/article/pii/B9780080506845500203]] |
-| [[Exhaustive Search]] |       es | ExhaustiveSearch  |  [[http://www.teses.usp.br/teses/disponiveis/45/45134/tde-05022013-123757/en.php]] |
+| [[Exhaustive Search]] |       es | ExhaustiveSearch  |  [[https://www.sciencedirect.com/science/article/pii/S2352711017300286]] |
 | [[K-Random U-chain]]  |   kruc | KRandomUChain | None |
 |  Parallelized SpecCMI with Nyström approximation | nystrom_spec_cmi | NystromSpecCMI | [[https://dl.acm.org/citation.cfm?id=2623611]] |
-| [[Random chain]]  |     rc | RandomChain | None |
+| [[Random chain]]  |     rc | RandomChain | [[https://www.sciencedirect.com/science/article/pii/S2352711017300286]] |
 | [[Ris--Barrera--Martins--Jr. | rbm | RBM | [[https://www.sciencedirect.com/science/article/pii/S0031320309003318]] |
 | [[Sequential Backward Floating Search]]  |   sbfs | SBFS |  [[http://www.sciencedirect.com/science/article/pii/0167865594901279]] |
 | [[Sequential Backward Search]]  |    sbs | SBS | [[http://ieeexplore.ieee.org/abstract/document/1057810/]] |
@@ -33,11 +33,12 @@ The lists below present each algorithm or cost function accompanied by its respe
 | [[Atashpaz-Gargari--Braga-Neto--Dougherty]]     |     abd      |             ABD          | [[http://ieeexplore.ieee.org/abstract/document/6735948/]] |             
 | [[Correlation-based Feature Selection]]         |    cfs      |             CFS          | [[https://waikato.researchgateway.ac.nz/handle/10289/1024]] |              
 | [[Conditional Mutual Information]]   |   cmi      | ConditionalMutualInformation  | [[http://dl.acm.org/citation.cfm?id=2623611]] |                
-| [[Explicitly-declared cost function]]   |  explicit      |        Explicit          | None |
+| [[Explicitly-declared cost function]]   |  explicit      |        Explicit          | [[https://www.sciencedirect.com/science/article/pii/S2352711017300286]] |
 | [[Hamming Distance]]  |   hamming_distance     |  HammingDistance         | [[http://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1950.tb00463.x/full]] |             
 | [[Mean Conditional Entropy]]  |   mce      | MeanConditionalEntropy        | [[https://link.springer.com/article/10.1007/s10044-006-0031-0]] |             
 | [[Mutual Information]]   |     mi      | MutualInformation          | [[https://link.springer.com/chapter/10.1007/978-0-387-34569-7_2]] |             
 | [[Point outlier in otherwise constant function]]  |   point      |           Point          | None |            
+| Signaling Network Simulator | sns | SigNetSim | [[https://signetsim.org/]] |
 | [[Subset Sum polynomial reduction]]   |    subset_sum     |        SubsetSum         | [[http://www.teses.usp.br/teses/disponiveis/45/45134/tde-05022013-123757/en.php]] |
 | [[Tailor Convex Hull]]      |       tailor      | TailorConvexHull          | [[https://link.springer.com/chapter/10.1007/978-3-642-38294-9_5]] |
 
