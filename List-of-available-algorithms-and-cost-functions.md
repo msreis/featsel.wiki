@@ -37,7 +37,7 @@ The lists below present each algorithm or cost function accompanied by its respe
 | [[Hamming Distance]]  |   hamming_distance     |  HammingDistance         | [[http://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1950.tb00463.x/full]] |             
 | [[Mean Conditional Entropy]]  |   mce      | MeanConditionalEntropy        | [[https://link.springer.com/article/10.1007/s10044-006-0031-0]] |             
 | [[Mutual Information]]   |     mi      | MutualInformation          | [[https://link.springer.com/chapter/10.1007/978-0-387-34569-7_2]] |             
-| [[Point outlier in otherwise constant function]]  |   point      |           Point          | None |            
+| [[Point outlier in otherwise constant function]]  |   point      |           Point          | [[https://www.sciencedirect.com/science/article/pii/S2352711017300286]] |            
 | Signaling Network Simulator | sns | SigNetSim | [[https://signetsim.org/]] |
 | [[Subset Sum polynomial reduction]]   |    subset_sum     |        SubsetSum         | [[http://www.teses.usp.br/teses/disponiveis/45/45134/tde-05022013-123757/en.php]] |
 | [[Tailor Convex Hull]]      |       tailor      | TailorConvexHull          | [[https://link.springer.com/chapter/10.1007/978-3-642-38294-9_5]] |
