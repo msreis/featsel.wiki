@@ -11,7 +11,7 @@ The lists below present each algorithm or cost function accompanied by its respe
 | [[CHC Genetic Algorithm]] | chcga | CHCGA | [[https://www.sciencedirect.com/science/article/pii/B9780080506845500203]] |
 | [[Exhaustive Search]] |       es | ExhaustiveSearch  |  [[https://www.sciencedirect.com/science/article/pii/S2352711017300286]] |
 | [[K-Random U-chain]]  |   kruc | KRandomUChain | None |
-|  Parallelized SpecCMI with Nyström approximation | nystrom_spec_cmi | NystromSpecCMI | [[https://dl.acm.org/citation.cfm?id=2623611]] |
+|  [[Parallelized SpecCMI with Nyström approximation]] | nystrom_spec_cmi | NystromSpecCMI | [[https://dl.acm.org/citation.cfm?id=2623611]] |
 | [[Random chain]]  |     rc | RandomChain | [[https://www.sciencedirect.com/science/article/pii/S2352711017300286]] |
 | [[Ris--Barrera--Martins--Jr]] | rbm | RBM | [[https://www.sciencedirect.com/science/article/pii/S0031320309003318]] |
 | [[Sequential Backward Floating Search]]  |   sbfs | SBFS |  [[http://www.sciencedirect.com/science/article/pii/0167865594901279]] |
