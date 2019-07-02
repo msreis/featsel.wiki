@@ -61,6 +61,10 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
 6. [[Using featsel main program]]
 
+   * [[Example using a XML file|Using-featsel-main-program#example-using-a-xml-file]]
+
+   * [[Example using a DAT file|Using-featsel-main-program#example-using-a-dat-file]]
+
 ***
 
 7. [[Running the benchmarking program]]
