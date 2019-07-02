@@ -12,6 +12,8 @@ This is the user's guide of featsel, a framework for benchmarking of feature sel
 
    * [[Mandatory dependencies|Requirements#mandatory-dependencies]]
 
+   * [[Default dependencies that can be removed by the user|Requirements#default-dependencies-that-can-be-removed by-the-user]]
+
    * [[Recommended dependencies|Requirements#recommended-dependencies]]
 
 ***
