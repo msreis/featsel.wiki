@@ -19,11 +19,11 @@ In order to run featsel, there are mandatory and recommended software requiremen
 
 ``sudo apt-get install liboctave-dev``
 
-Additionally, the user must set the -I option in the ``Makefile`` and ``Makefile.tpl`` files, including the octave version; for example: 
+Additionally, the user must set the ``-I`` option in the ``Makefile`` and ``Makefile.tpl`` files, including the octave version; for example: 
 
 ``-I/usr/include/octave-4.2.2/octave``.
 
-However, once GNU octave is used only by the algorithms SpecCMI (code ``spec_cmi``) and NystromSpecCMI (code ``nystrom_spec_cmi``), if the user removes those two algorithms before compilation then the installation of octave libraries is not necessary. For proper directions of removal of algorithms, refer to [[Section 4 of this user guide|Adding-and-removing-algorithms-and-cost-functions#removing-an-algorithm]].
+However, once GNU octave is used only by the algorithms SpecCMI (code ``spec_cmi``) and NystromSpecCMI (code ``nystrom_spec_cmi``), if the user removes those two algorithms before compilation then the installation of octave libraries is not necessary. For proper directions of algorithm removals, refer to [[Section 4 of this user guide|Adding-and-removing-algorithms-and-cost-functions#removing-an-algorithm]].
 
 ***
 
