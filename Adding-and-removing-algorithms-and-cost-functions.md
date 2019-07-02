@@ -1,4 +1,4 @@
-Codes and class names of the available algorithms and cost functions are stored in the flat files ``ListOfAlgorithms.txt`` and ``ListOfCostFunctions.txt``, respectively. However, manually edition of those files is not recommended; if the user wants to add or remove an algorithm and/or a cost function, he/she must proceed as explained in the following.
+Codes and class names of the available algorithms and cost functions are stored in the flat files ``ListOfAlgorithms.txt`` and ``ListOfCostFunctions.txt``, respectively. However, manual edition of those files is not recommended; if the user wants to add or remove an algorithm and/or a cost function, he/she must proceed as explained in the following.
 
 ## Adding a New Algorithm
 
