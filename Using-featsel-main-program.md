@@ -1,5 +1,5 @@
 
-To run the featsel main program, after a successful compilation just type 
+To run the featsel main program, after a successful compilation just type:
 
 ```
 > bin/featsel
