@@ -61,4 +61,4 @@ Elapsed time of execution of the algorithm (in microseconds): 5585
 == End of processing ==
 ```
 
-Observe that just one subset was showed, since the default number of best subsets is one. If the user wants to increase that number, he/she must use the ``-m`` argument (in the XML example above, four best subsets was shown due the usage of the ``-m 4`` argument).
+Observe that just one subset was showed, since the default number of best subsets is one. If the user wants to increase that number, he/she must use the ``-m`` argument (in the XML example above, four best subsets was shown due the usage of ``-m 4``).
