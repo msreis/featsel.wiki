@@ -5,7 +5,7 @@ To run the featsel main program, after a successful compilation just type:
 > bin/featsel
 ```
 
-inside the main directory. For the proper use of the parameters, type ```bin/featsel -h``` or look at featsel paper describing this framework.
+inside the main directory. For the proper use of the parameters, type ```bin/featsel -h``` or look at [[featsel paper|https://www.sciencedirect.com/science/article/pii/S2352711017300286]] describing this framework.
 
 In the following, we provide two syntax examples, one using a XML file and another with a DAT one. For a description of those two formats, refer to [[Section 8|Input formats]].
 
